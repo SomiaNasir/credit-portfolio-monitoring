@@ -1,0 +1,26 @@
+
+version: 2
+
+sources:
+  - name: portfolio_raw
+    description: "Raw operational credit portfolio data ingested from synthetic CSV source files."
+    schema: raw
+
+    tables:
+      - name: customers
+        description: "Customer demographic and employment information."
+
+      - name: accounts
+        description: "Credit account details and account limits."
+
+      - name: transactions
+        description: "Purchase, cash advance, fee, interest and refund events."
+
+      - name: payments
+        description: "Customer payment events and processing outcomes."
+
+      - name: monthly_account_snapshots
+        description: "Monthly account-level financial position snapshots."
+
+      - name: account_status_history
+        description: "Historical account status changes and effective timestamps."

@@ -1,0 +1,24 @@
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# dbt generated files
+credit_portfolio/target/
+credit_portfolio/dbt_packages/
+credit_portfolio/logs/
+
+# Local DuckDB databases
+*.duckdb
+*.duckdb.wal
+
+# Environment variables and secrets
+.env
+
+# Deferred UCI historical credit-risk dataset
+data/raw/
+inspect_uci.py
+ingestion/
+
+# Root-level logs
+/logs/
